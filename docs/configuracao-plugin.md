@@ -93,6 +93,25 @@ instalação silenciosa (`/S`) — já com o endereço do GLPI da aba Conexão, 
 
 ![Gerador de comando da aba Instalador: nome do atalho, opções (/S, /LOCK_SERVER) e a prévia do comando](imagens/configuracao-instalador-gerador.png)
 
+## Recursos de IA (plugin AI Assist)
+
+O app mostra o cartão **Assistente de IA** na lateral do chamado quando o plugin **AI Assist** está
+instalado e ativo no GLPI. Não há opção a configurar no `glpidesktop`: valem os direitos e os recursos
+do próprio AI Assist.
+
+| No GLPI | No app |
+|---|---|
+| Recurso ligado na configuração do AI Assist (Resumo, Sentimento) | a parte correspondente do cartão pode aparecer |
+| Perfil com **Acessar o AI Assist**, na interface padrão | vê o resumo e o sentimento já gerados |
+| + **Resumir chamado** / **Analisar sentimento** e direito de alterar o chamado | botões **Gerar/Atualizar resumo** e **Analisar sentimento** |
+| + **Sugerir resposta**, direito de alterar o chamado e chamado aberto | botão **IA** na caixa de resposta: Sugerir resposta, Pedir detalhes, Redigir solução e Revisar meu texto (o recurso Sugestão de resposta precisa estar ligado) |
+| + **Consultar o Hermes**, com o Hermes ligado e configurado no AI Assist, e chamado aberto | **Consultar o Hermes** no botão **IA**; inserir a resposta como acompanhamento privado exige poder adicionar acompanhamentos |
+| Perfil com **Configurar** do GLPI (`config` escrita) | tudo, como no próprio AI Assist |
+| Perfil da interface simplificada (Self-Service) | nada de IA |
+
+Os pedidos de nova análise vão direto ao AI Assist, que confere o direito outra vez, mascara os dados
+pessoais, conta a cota e registra o uso, como na tela do GLPI.
+
 ## Ícone
 
 | Opção | No app |

@@ -3,6 +3,37 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). App e plugin saem
 juntos em cada release; use os dois da mesma release.
 
+## [0.22.0] — 2026-12-09
+
+App e plugin novos: use os dois desta release. O app 0.22.0 funciona com o plugin 0.23.0, mas sem o
+cartão de IA. Os recursos de IA exigem o plugin AI Assist ativo no GLPI.
+
+### App GLPI Desktop Client 0.22.0
+
+#### Adicionado
+- **Assistente de IA na lateral do chamado** (perfis técnicos). Mostra o sentimento do requerente, a
+  urgência e o resumo gerados pelo plugin AI Assist, com os botões **Gerar/Atualizar resumo** e
+  **Analisar sentimento**. Cada parte aparece só para quem o perfil permite no AI Assist.
+- **Botão IA na caixa de resposta** (perfis técnicos, chamado aberto), com as funções do AI Assist que
+  a tela do GLPI oferece: em Resposta, **Sugerir resposta**, **Pedir detalhes ao requerente**, **Revisar
+  meu texto** e **Consultar o Hermes**; em Solução, **Redigir solução** e **Revisar meu texto**. O texto
+  aparece numa prévia e só vai para o editor quando você clica; nada é enviado sozinho.
+- **Hermes no app:** avaliar o chamado ou fazer perguntas, com a conversa mantida no chamado enquanto o
+  app está aberto; a resposta pode ir para o editor ou virar acompanhamento privado.
+
+#### Segurança
+- **DOMPurify 3.5.1** (era 3.4.17), a biblioteca que limpa o HTML dos chamados antes de exibir. Corrige
+  dois alertas de gravidade alta da biblioteca (GHSA-qm7q-q8h9-jg8q e GHSA-hrxw-jjj6-2g2j), numa opção
+  que o app não usa.
+
+### Plugin glpidesktop 0.24.0
+
+#### Adicionado
+- **Recursos de IA por perfil:** o plugin informa ao app o que cada perfil pode ver e usar com o
+  AI Assist (resumo, sentimento, funções de texto da resposta e Hermes), com as mesmas regras da tela do
+  GLPI, e entrega o resumo e o sentimento já guardados, sem chamar a IA. Sem o AI Assist, o app não
+  mostra nada de IA.
+
 ## [0.21.0] — 2026-11-26
 
 App e plugin novos: use os dois desta release. O app 0.21.0 funciona com o plugin 0.22.0, mas sem o

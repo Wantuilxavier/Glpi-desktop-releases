@@ -46,6 +46,18 @@ mensagens em [Instalação nas estações](instalacao-estacoes.md#instalação-m
   pendência cadastrado no GLPI (ou "Sem motivo") e, se quiser, escreva um acompanhamento para o
   requerente. Se o motivo tiver lembretes automáticos, o app mostra como eles vão funcionar. O motivo
   aparece ao lado do status, também para o requerente.
+- **Assistente de IA** (perfis técnicos, só com o plugin AI Assist no GLPI): na lateral do chamado,
+  o cartão **Assistente de IA** mostra o sentimento do requerente, a urgência e o resumo do chamado já
+  gerados pelo AI Assist. **Gerar resumo** / **Atualizar resumo** e **Analisar sentimento** pedem uma
+  nova análise ao AI Assist; se o chamado não mudou, o resumo guardado volta sem gastar a cota. O cartão
+  e cada botão só aparecem para quem o perfil permite (aba **AI Assist** do perfil no GLPI).
+- **IA na resposta** (perfis técnicos, com o AI Assist): o botão **IA** na barra da caixa de resposta
+  abre as funções do modo escolhido. Em **Resposta**: Sugerir resposta, Pedir detalhes ao requerente,
+  Revisar meu texto e Consultar o Hermes. Em **Solução**: Redigir solução e Revisar meu texto. O texto
+  aparece numa prévia acima do editor; nada é enviado sozinho. Use **Inserir no editor** (ou
+  **Substituir meu texto**, na revisão; Ctrl+Z volta ao seu texto), revise e envie. O **Hermes** consulta
+  o chamado e os sistemas da TI só para leitura; a resposta pode ir para o editor ou virar um
+  acompanhamento privado. Em chamado solucionado ou fechado o botão não aparece.
 - **Novidades:** notificação do Windows, número no ícone da barra de tarefas e da bandeja e o botão do app piscando na barra de tarefas, na cor de aviso do Windows (vermelho no Windows 11, laranja no Windows 10): pisca algumas vezes e depois fica destacado até você abrir o app.
 - **Tema:** na engrenagem (canto superior direito) — seguir o Windows, claro ou escuro, com ou sem as
   cores do GLPI.
