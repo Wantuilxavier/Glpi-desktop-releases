@@ -57,7 +57,13 @@ mensagens em [Instalação nas estações](instalacao-estacoes.md#instalação-m
   aparece numa prévia acima do editor; nada é enviado sozinho. Use **Inserir no editor** (ou
   **Substituir meu texto**, na revisão; Ctrl+Z volta ao seu texto), revise e envie. O **Hermes** consulta
   o chamado e os sistemas da TI só para leitura; a resposta pode ir para o editor ou virar um
-  acompanhamento privado. Em chamado solucionado ou fechado o botão não aparece.
+  acompanhamento privado. No Hermes, as **perguntas prontas** (botões acima do campo) só preenchem a
+  pergunta: confira, complete se quiser e clique em **Perguntar**. Em chamado solucionado ou fechado o
+  botão não aparece.
+- **Telegram** (se o seu perfil permitir): clique em **Associar Telegram** no convite do topo da lista ou em
+  **Telegram** na engrenagem. O navegador abre a conversa com o bot; escolha abrir no Telegram (aplicativo ou
+  Telegram Web) e toque em **Iniciar**. O app confirma sozinho. Depois disso, os avisos dos seus chamados
+  chegam também pelo Telegram.
 - **Novidades:** notificação do Windows, número no ícone da barra de tarefas e da bandeja e o botão do app piscando na barra de tarefas, na cor de aviso do Windows (vermelho no Windows 11, laranja no Windows 10): pisca algumas vezes e depois fica destacado até você abrir o app.
 - **Tema:** na engrenagem (canto superior direito) — seguir o Windows, claro ou escuro, com ou sem as
   cores do GLPI.

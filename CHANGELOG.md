@@ -3,6 +3,52 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). App e plugin saem
 juntos em cada release; use os dois da mesma release.
 
+## [0.24.0] — 2026-12-09
+
+App e plugin novos: use os dois desta release. O app 0.24.0 funciona com o plugin 0.25.0, só sem o Telegram.
+O Telegram exige o plugin Telegram (telegrambot) ativo no GLPI, com o bot configurado.
+
+### App GLPI Desktop Client 0.24.0
+
+#### Adicionado
+- **Associar o Telegram pelo app:** um convite no topo da lista ("Receba os avisos dos seus chamados no
+  Telegram") e o item **Telegram** na engrenagem. O app gera o código pelo plugin Telegram, abre a conversa com
+  o bot no navegador (aplicativo do Telegram ou Telegram Web, como na tela do GLPI) e confirma sozinho quando
+  o vínculo acontece. Se o Telegram não enviar o código, o painel mostra a mensagem para mandar ao bot.
+  Pelo mesmo item dá para desassociar.
+- O convite pode ser dispensado ("Agora não"); o item da engrenagem continua.
+
+### Plugin glpidesktop 0.26.0
+
+#### Adicionado
+- **Telegram no app:** diz se o usuário pode associar o próprio Telegram (direito **Vincular o próprio
+  Telegram** na aba Telegram do perfil), se já associou e se o convite deve aparecer: técnicos e, no portal,
+  quem recebe os avisos de colaborador (direito **Acompanhar chamado pelo bot**, avisos ligados e login na
+  lista do piloto, se houver). Relê o direito do perfil a cada consulta: liberar ou retirar no GLPI vale no app
+  em até 30 minutos, sem reinstalar nem entrar de novo.
+
+## [0.23.0] — não publicada separadamente (incluída na 0.24.0)
+
+App e plugin novos: use os dois desta release. O app 0.23.0 funciona com o plugin 0.24.0, com o menu de IA
+próprio, sem as perguntas prontas do Hermes e sem os interruptores.
+
+### App GLPI Desktop Client 0.23.0
+
+#### Adicionado
+- **Perguntas prontas do Hermes** (AI Assist 3.7.1 ou mais novo): botões acima do campo de pergunta, com a lista
+  configurada no AI Assist. O clique só preenche o campo; você confere, completa se quiser e clica em
+  **Perguntar**. Nenhuma consulta é gasta no clique.
+- **Menu do botão IA vindo do plugin:** textos e ordem das funções mudam com uma atualização só do plugin, sem
+  reinstalar o app nas estações. O app continua aceitando apenas as funções que sabe executar.
+
+### Plugin glpidesktop 0.25.0
+
+#### Adicionado
+- **Recursos de IA no app** (aba Conexão): três opções, **Assistente de IA na lateral do chamado**, **Funções de
+  texto no botão IA** e **Hermes no botão IA**, para tirar cada parte só do app (a tela do GLPI não muda).
+  Padrão: mostrar, seguindo os direitos de cada perfil.
+- A ação de IA do app passa a enviar o menu do botão IA e as perguntas prontas do Hermes configuradas no AI Assist.
+
 ## [0.22.0] — 2026-12-09
 
 App e plugin novos: use os dois desta release. O app 0.22.0 funciona com o plugin 0.23.0, mas sem o

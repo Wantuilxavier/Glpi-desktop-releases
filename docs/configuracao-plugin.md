@@ -95,9 +95,19 @@ instalação silenciosa (`/S`) — já com o endereço do GLPI da aba Conexão, 
 
 ## Recursos de IA (plugin AI Assist)
 
-O app mostra o cartão **Assistente de IA** na lateral do chamado quando o plugin **AI Assist** está
-instalado e ativo no GLPI. Não há opção a configurar no `glpidesktop`: valem os direitos e os recursos
-do próprio AI Assist.
+O app mostra os recursos do plugin **AI Assist** quando ele está instalado e ativo no GLPI: o cartão
+**Assistente de IA** na lateral do chamado e o botão **IA** na caixa de resposta. Valem os direitos e os
+recursos do próprio AI Assist, e mais as opções **Recursos de IA no app** da aba Conexão (plugin 0.25.0):
+
+| Opção (aba Conexão) | Não mostrar = some só do app |
+|---|---|
+| Assistente de IA na lateral do chamado | resumo e sentimento |
+| Funções de texto no botão IA | Sugerir resposta, Pedir detalhes, Redigir solução e Revisar meu texto |
+| Hermes no botão IA | Consultar o Hermes e as perguntas prontas |
+
+Padrão: **Mostrar** nas três. A mudança vale na próxima vez que um chamado for aberto no app; não é
+preciso atualizar o app. As **perguntas prontas do Hermes** vêm do AI Assist (3.7.1 ou mais novo, cartão
+"Hermes Agent", campo "Perguntas prontas"): editar a lista lá muda o app também.
 
 | No GLPI | No app |
 |---|---|
@@ -111,6 +121,24 @@ do próprio AI Assist.
 
 Os pedidos de nova análise vão direto ao AI Assist, que confere o direito outra vez, mascara os dados
 pessoais, conta a cota e registra o uso, como na tela do GLPI.
+
+## Telegram (plugin Telegram)
+
+Com o plugin **Telegram** (telegrambot) ativo e o bot configurado, o app oferece associar o Telegram do
+usuário. Não há opção a configurar no `glpidesktop`: valem os direitos e a configuração do próprio plugin
+Telegram.
+
+| No GLPI | No app |
+|---|---|
+| Perfil com **Vincular o próprio Telegram** (aba Telegram do perfil), ou com **Configurar** do GLPI | item **Telegram** na engrenagem: associar, ver se está associado e desassociar |
+| + interface padrão (técnicos), ainda sem associar | convite no topo da lista, que pode ser dispensado |
+| + interface simplificada: **Acompanhar chamado pelo bot**, avisos ao requerente ligados e login na lista do **Piloto** (vazia = todos) | convite no topo da lista |
+| Sem o direito | nada de Telegram |
+
+O app consulta o GLPI ao entrar, ao trocar de perfil e a cada 30 minutos, relendo o direito do perfil:
+liberar para mais perfis, esvaziar a lista do piloto ou retirar o direito vale no app sem reinstalar.
+O código de vínculo é gerado pelo plugin Telegram, vale 10 minutos e só funciona na conversa privada
+com o bot.
 
 ## Ícone
 
