@@ -37,7 +37,7 @@ mensagens em [Instalação nas estações](instalacao-estacoes.md#instalação-m
   observador, período e título (técnico, grupo e observador só para perfis técnicos). "Salvar como
   filtro" grava nas pesquisas salvas do GLPI: o filtro aparece em outros computadores e no GLPI web.
   No menu "⋯" do filtro: editar, renomear, definir como padrão (o app abre nele) e excluir.
-- **Abrir um chamado:** aba **Novo chamado**, com os formulários do GLPI que o usuário pode responder.
+- **Abrir um chamado:** aba **Novo chamado**, com os formulários do GLPI que o usuário pode responder. Na pergunta **Dispositivos do usuário**, o computador em que o app está aberto já vem escolhido (desde a 0.27.0, com o plugin 0.28.0). Formulário com pergunta de um tipo que o app não desenha aparece com **Abre no GLPI** e abre a tela do GLPI numa janela.
   O rascunho é salvo sozinho até o envio, e dá para anexar arquivos, capturas e gravações de tela
   (veja [Capturar, gravar e ver anexos](#capturar-gravar-e-ver-anexos)).
 - **Responder:** no chamado aberto, com texto formatado, imagens coladas e anexos. Na lateral, cada

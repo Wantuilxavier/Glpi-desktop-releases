@@ -3,6 +3,24 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). App e plugin saem
 juntos em cada release; use os dois da mesma release.
 
+## [0.27.0] — 2026-12-10
+
+App e plugin novos. O app 0.27.0 funciona com o plugin 0.27.1 (o formulário com "Dispositivos do usuário" continua
+abrindo na tela do GLPI), e o plugin 0.28.0 funciona com os apps anteriores (idem).
+
+### App GLPI Desktop Client 0.27.0
+
+#### Adicionado
+- **Pergunta "Dispositivos do usuário" no app.** Formulários com esse tipo de pergunta deixam de abrir na tela do
+  GLPI. O app mostra a mesma lista do GLPI (meus dispositivos, dos meus grupos e os ligados a eles), agrupada, e
+  o computador em que o app está aberto já vem escolhido, se estiver na lista.
+
+### Plugin glpidesktop 0.28.0
+
+#### Adicionado
+- O formulário descreve a pergunta "Dispositivos do usuário" (as opções da tela do GLPI) para o app que declara
+  o recurso; app anterior continua recebendo o formulário como "Abre no GLPI".
+
 ## [0.26.0] — 2026-12-10
 
 Só o app. O plugin continua o 0.27.1.
