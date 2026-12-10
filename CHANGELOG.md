@@ -3,6 +3,23 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). App e plugin saem
 juntos em cada release; use os dois da mesma release.
 
+## [0.25.0] — 2026-12-10
+
+App e plugin novos. O app 0.25.0 funciona com o plugin 0.27.0 (só o texto da aba Estações fica desatualizado), e o
+plugin 0.27.1 funciona com os apps anteriores.
+
+### App GLPI Desktop Client 0.25.0
+
+#### Alterado
+- **A aba Estações do plugin fica em dia mais rápido.** Com o app aberto, a estação (nome do computador, versão do
+  app e do Windows) é enviada a cada hora, e não mais uma vez por dia. O envio a cada login continua. É uma
+  chamada pequena por computador por hora.
+
+### Plugin glpidesktop 0.27.1
+
+#### Alterado
+- Texto da aba **Estações**: o app envia a estação a cada login e a cada hora (até o app 0.24.0, uma vez por dia).
+
 ## [Plugin 0.27.0] — 2026-12-10
 
 Só o plugin. O app continua o 0.24.0 e não precisa ser reinstalado nas estações.
