@@ -3,6 +3,26 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). App e plugin saem
 juntos em cada release; use os dois da mesma release.
 
+## [Plugin 0.27.0] — 2026-12-10
+
+Só o plugin. O app continua o 0.24.0 e não precisa ser reinstalado nas estações.
+
+### Plugin glpidesktop 0.27.0
+
+#### Alterado
+- **Aba Estações com uma linha por computador.** Antes havia uma linha por computador e usuário: quando outra
+  pessoa já tinha entrado no app no mesmo computador, a linha dela ficava parada na versão daquele dia e o
+  computador aparecia repetido, às vezes como desatualizado. Agora vale o envio mais recente do computador, de
+  qualquer usuário; a coluna **Último usuário** mostra quem foi, com "(+N)" quando outros usuários também já
+  entraram no app ali. Os filtros e o CSV seguem a mesma regra. Nada muda no banco: o plugin continua guardando
+  quem usou cada computador (é o que permite vincular o computador ao chamado).
+
+#### Adicionado
+- **Versão no inventário:** nova coluna com a versão do app que o GLPI Agent encontrou instalada no computador
+  (programas do computador no inventário do GLPI, nome começando com "GLPI Desktop Client"). Não depende de
+  ninguém abrir o app. O filtro de versão e o destaque "desatualizada" usam a maior das duas versões. Só aparece
+  para computadores que estão no inventário do GLPI.
+
 ## [0.24.0] — 2026-12-09
 
 App e plugin novos: use os dois desta release. O app 0.24.0 funciona com o plugin 0.25.0, só sem o Telegram.
