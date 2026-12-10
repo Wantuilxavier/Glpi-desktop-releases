@@ -64,7 +64,7 @@ mensagens em [Instalação nas estações](instalacao-estacoes.md#instalação-m
   **Telegram** na engrenagem. O navegador abre a conversa com o bot; escolha abrir no Telegram (aplicativo ou
   Telegram Web) e toque em **Iniciar**. O app confirma sozinho. Depois disso, os avisos dos seus chamados
   chegam também pelo Telegram.
-- **Novidades:** notificação do Windows, número no ícone da barra de tarefas e da bandeja e o botão do app piscando na barra de tarefas, na cor de aviso do Windows (vermelho no Windows 11, laranja no Windows 10): pisca algumas vezes e depois fica destacado até você abrir o app.
+- **Novidades:** notificação do Windows, número no ícone da barra de tarefas e da bandeja e o botão do app piscando na barra de tarefas, na cor de aviso do Windows (vermelho no Windows 11, laranja no Windows 10): pisca algumas vezes e depois fica destacado até você abrir o app. A notificação fica cerca de 25 segundos na tela e depois continua na Central de Notificações do Windows (Windows + N). Quando um chamado é fechado, ela diz como: solução aprovada (e por quem), fechamento automático pelo prazo ou fechado por alguém. Você não recebe aviso do que você mesmo fez.
 - **Tema:** na engrenagem (canto superior direito) — seguir o Windows, claro ou escuro, com ou sem as
   cores do GLPI.
 - **Avisos:** na engrenagem, em **Configurar avisos**, escolha quais notificações quer receber (o item

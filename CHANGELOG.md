@@ -3,6 +3,27 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). App e plugin saem
 juntos em cada release; use os dois da mesma release.
 
+## [0.26.0] — 2026-12-10
+
+Só o app. O plugin continua o 0.27.1.
+
+### App GLPI Desktop Client 0.26.0
+
+#### Alterado
+- **Aviso de chamado fechado diz o que aconteceu.** Em vez de "Status: Fechado", o aviso informa se a solução
+  foi aprovada (e por quem), se o chamado foi fechado automaticamente porque a solução ficou sem resposta no
+  prazo, ou quem o fechou.
+- **Quem solucionou é avisado.** O técnico atribuído recebe "Sua solução foi aprovada por …" (ou o fechamento
+  automático), além de "Solução recusada". Quem também é requerente ou observador recebe um aviso só. Na
+  engrenagem, **Configurar avisos**, o item passou a se chamar **Solução aprovada ou recusada**.
+- **Notificação fica mais tempo na tela:** cerca de 25 segundos, em vez de 5; depois continua na Central de
+  Notificações do Windows.
+
+#### Corrigido
+- O app não avisa mais uma mudança de status feita pelo próprio usuário (por exemplo, quando você fecha ou
+  coloca como pendente um chamado em que também é observador).
+- Chamado solucionado e fechado entre duas verificações mostrava "Solução proposta"; agora mostra o fechamento.
+
 ## [0.25.0] — 2026-12-10
 
 App e plugin novos. O app 0.25.0 funciona com o plugin 0.27.0 (só o texto da aba Estações fica desatualizado), e o
