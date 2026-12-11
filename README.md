@@ -65,6 +65,7 @@ sha256sum -c SHA256SUMS.txt --ignore-missing
 
 | Plugin | App | GLPI | PHP |
 |---|---|---|---|
+| 0.28.1 | 0.27.0 | 11.0.x | 8.2 ou mais novo |
 | 0.28.0 | 0.27.0 | 11.0.x | 8.2 ou mais novo |
 | 0.27.1 | 0.26.0 | 11.0.x | 8.2 ou mais novo |
 | 0.27.1 | 0.25.0 | 11.0.x | 8.2 ou mais novo |

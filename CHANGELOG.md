@@ -3,6 +3,17 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). App e plugin saem
 juntos em cada release; use os dois da mesma release.
 
+## [0.28.1] — 2026-12-11
+
+Só o plugin. Funciona com o app 0.27.0 e os anteriores; o app não precisa ser atualizado.
+
+### Plugin glpidesktop 0.28.1
+
+#### Alterado
+- **Perguntas prontas do Hermes conforme o chamado.** Com o AI Assist 3.7.3 ou mais novo, o app mostra as mesmas
+  perguntas da tela do GLPI, montadas a partir do chamado (computador do requerente, impressora do local, alerta do
+  Zabbix, rede ou CFTV do site). Com AI Assist mais antigo, continua mostrando a lista configurada.
+
 ## [0.27.0] — 2026-12-10
 
 App e plugin novos. O app 0.27.0 funciona com o plugin 0.27.1 (o formulário com "Dispositivos do usuário" continua
